@@ -32,7 +32,7 @@ Signals are generated through vectorised comparisons of the two EMAs.
 
 - Daily log returns are computed from price data.  
 - Trading signals are shifted by forward one period to remove lookahead bias.  
-- Strategy returns = shifted signal x market returns.  
+- Strategy returns = shifted signal × market returns.  
 - Cumulative performance derived from exponentiated cumulative log returns.  
 - Drawdowns calculated using rolling cumulative maximum.  
 
